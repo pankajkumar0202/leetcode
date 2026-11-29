@@ -7,18 +7,22 @@ class Solution {
             mp.put(nums[i],mp.getOrDefault(nums[i],0)+1);
         }
           
-        String s = "";
+        
         int temp = 0;
         int ans = -1;
         for(int i = 0; i<nums.length; i++) {
+            int rev = 0;
+            temp = nums[i];
 
-            StringBuilder sb = new StringBuilder();
-            sb.append(nums[i]);
-            sb.reverse();
-            s = sb.toString();
-            temp = Integer.parseInt(s);
+            while(temp != 0) {
 
-            if(nums[i] != 0 && !mp.containsKey(temp))  {
+                int ld = temp % 10;
+                rev = rev*10 + ld;
+                temp /= 10;
+
+            }
+
+            if(nums[i] != 0 && !mp.containsKey(rev))  {
                return nums[i];
                
             }
