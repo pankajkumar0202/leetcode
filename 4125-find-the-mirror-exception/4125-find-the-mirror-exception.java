@@ -19,7 +19,7 @@ class Solution {
             temp = Integer.parseInt(s);
 
             if(nums[i] != 0 && !mp.containsKey(temp))  {
-                ans = nums[i];
+               return nums[i];
                
             }
             
