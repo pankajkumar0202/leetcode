@@ -1069,4 +1069,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/pankajkumar0202/leetcode/tree/master/0707-design-linked-list) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/pankajkumar0202/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
